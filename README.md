@@ -27,3 +27,7 @@ Compare the full result with the SHA-256 checksum in the notes for that version.
 ## Share feedback
 
 Use the Support link on the [Sortern product page](https://www.yashkeshan.com/products/sortern). Include your macOS and Sortern versions, the steps you took and the result you expected. For a sorting issue, a fictional sender, subject line and folder description are enough. Keep real messages and account details private.
+
+## License
+
+Sortern is proprietary software. See [LICENSE](LICENSE) and the [terms](https://www.yashkeshan.com/products/sortern/terms).
