@@ -4,7 +4,7 @@ Sortern helps you file Apple Mail messages into folders you describe in plain En
 
 **[Download the latest release](https://github.com/yashkeshan/sortern-releases/releases/latest)** · [Setup guide](https://www.yashkeshan.com/products/sortern/guide) · [Product overview](https://www.yashkeshan.com/products/sortern)
 
-This repository distributes notarized Mac builds. The app source code is maintained separately.
+This repository distributes notarized Mac builds. The source code is at [yashkeshan/sortern-app](https://github.com/yashkeshan/sortern-app).
 
 ## Install and try it
 
@@ -30,4 +30,6 @@ Use the Support link on the [Sortern product page](https://www.yashkeshan.com/pr
 
 ## License
 
-Sortern is proprietary software. See [LICENSE](LICENSE) and the [terms](https://www.yashkeshan.com/products/sortern/terms).
+Sortern's source code is open under the [Apache License 2.0](LICENSE), at
+[yashkeshan/sortern-app](https://github.com/yashkeshan/sortern-app). The name and icon are not
+covered. Using the app is also subject to the [terms](https://www.yashkeshan.com/products/sortern/terms).
